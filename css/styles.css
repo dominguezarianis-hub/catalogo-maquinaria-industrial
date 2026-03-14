@@ -1,0 +1,62 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f6f6f6;
+  color: #2F2F2F;
+}
+
+.navbar {
+  margin-bottom: 20px;
+  background-color: #002855 !important;
+}
+
+.navbar-brand {
+  font-weight: bold;
+}
+
+.hero {
+  background: linear-gradient(to right, #002855, #00418c);
+  color: white;
+  padding: 60px;
+  border-radius: 10px;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.seccion {
+  margin-top: 50px;
+}
+
+.card img {
+  height: 200px;
+  object-fit: contain;
+  background: #fff;
+}
+
+.detalle-img {
+  height: 350px;
+  object-fit: contain;
+  background: #fff;
+}
+
+.card-title {
+  color: #002855;
+  font-weight: bold;
+}
+
+.btn-primary {
+  background-color: #0057b7;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #00418c;
+}
+
+footer {
+  margin-top: 50px;
+  padding: 20px;
+  background-color: #002855;
+  color: white;
+  text-align: center;
+}
